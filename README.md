@@ -24,7 +24,7 @@ This list is maintained by [Frederic Cambus](https://www.cambus.net). For update
 ## Configuration
 
 * [Nginx HTTP server boilerplate configs](https://github.com/h5bp/server-configs-nginx) ⭐ 11,564 | 🐛 1 | 📅 2026-06-20
-* [Gixy - Nginx configuration static analyzer](https://github.com/yandex/gixy) ⭐ 8,557 | 🐛 59 | 🌐 Python | 📅 2024-07-28 - Maintained forks: [gixy-ng](https://github.com/dvershinin/gixy) ⭐ 1,196 | 🐛 0 | 🌐 Python | 📅 2026-11-23, [gixy-next](https://github.com/MegaManSec/Gixy-Next) ⭐ 196 | 🐛 2 | 🌐 Python | 📅 2026-11-22
+* [Gixy - Nginx configuration static analyzer](https://github.com/yandex/gixy) ⭐ 8,557 | 🐛 59 | 🌐 Python | 📅 2024-07-28 - Maintained forks: [gixy-ng](https://github.com/dvershinin/gixy) ⭐ 1,197 | 🐛 0 | 🌐 Python | 📅 2026-11-23, [gixy-next](https://github.com/MegaManSec/Gixy-Next) ⭐ 196 | 🐛 2 | 🌐 Python | 📅 2026-11-22
 * [Nginx Boilerplate - Configuration template and a set of handy must-have snippets](https://github.com/nginx-boilerplate/nginx-boilerplate) ⭐ 2,427 | 🐛 1 | 🌐 Dockerfile | 📅 2018-07-26
 * [Nginx common configuration - Universal config and snippets](https://github.com/tldr-devops/nginx-common-configuration) ⭐ 583 | 🐛 0 | 🌐 Dockerfile | 📅 2023-07-17
 * [Beginner's Guide](https://nginx.org/en/docs/beginners_guide.html)
@@ -66,7 +66,7 @@ This list is maintained by [Frederic Cambus](https://www.cambus.net). For update
 
 ## APIs
 
-* [Kong - Management Layer for Microservices and APIs](https://github.com/kong/kong) ⭐ 44,429 | 🐛 239 | 🌐 Lua | 📅 2026-11-23
+* [Kong - Management Layer for Microservices and APIs](https://github.com/kong/kong) ⭐ 44,428 | 🐛 239 | 🌐 Lua | 📅 2026-11-23
 * [Telize - JSON IP and GeoIP REST API (IP Geolocation) built on Nginx and Lua](https://www.telize.com)
 * [GIN - JSON-API framework](https://gin.io/)
 
@@ -88,7 +88,7 @@ This list is maintained by [Frederic Cambus](https://www.cambus.net). For update
 
 ## Nginx + Lua
 
-* [nginx-lua - Nginx 1.19+ with LUA support based on Alpine Linux, Amazon Linux, CentOS, Debian, Fedora and Ubuntu.](https://github.com/fabiocicerchia/nginx-lua) ⭐ 228 | 🐛 20 | 🌐 Dockerfile | 📅 2026-11-28
+* [nginx-lua - Nginx 1.19+ with LUA support based on Alpine Linux, Amazon Linux, CentOS, Debian, Fedora and Ubuntu.](https://github.com/fabiocicerchia/nginx-lua) ⭐ 228 | 🐛 24 | 🌐 Dockerfile | 📅 2026-11-29
 * [LSSO - Lua + Nginx SSO System with an OAuth Backend](https://github.com/pirogoeth/lsso) ⭐ 47 | 🐛 6 | 🌐 Lua | 📅 2017-01-02
 * [Nginx, Lua, and beyond](https://agentzh.org/misc/slides/nginx-lua-and-beyond.pdf)
 * [Pushing Nginx to its limit with Lua](https://blog.cloudflare.com/pushing-nginx-to-its-limit-with-lua/)
@@ -146,4 +146,4 @@ To the extent possible under law, [Frederic Cambus](https://www.cambus.net) has 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
